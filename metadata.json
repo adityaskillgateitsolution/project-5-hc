@@ -1,0 +1,7 @@
+{
+  "name": "HealSecure Enterprise Admin Portal",
+  "description": "A high-security, role-based healthcare administration and compliance management platform with real-time audit logs and HIPAA monitoring.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
